@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.*
+backend/.venv/
+frontend/node_modules/
+frontend/.next/
+.DS_Store
+.idea/
+.vscode/
